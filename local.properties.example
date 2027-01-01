@@ -1,0 +1,10 @@
+# Copy this file to local.properties and fill in your local paths and API keys.
+sdk.dir=C\:\\Users\\<your-user>\\AppData\\Local\\Android\\Sdk
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_ANDROID_SDK_API_KEY
+ADMOB_APP_ID=ca-app-pub-6778581968244410~YOUR_APP_ID
+
+# Release signing (keep in local.properties only; never commit):
+KEYSTORE_FILE=C\:\\Users\\<your-user>\\Downloads\\ontariokey.jks
+KEYSTORE_PASSWORD=your_keystore_password
+KEY_ALIAS=your_key_alias
+KEY_PASSWORD=your_key_password
