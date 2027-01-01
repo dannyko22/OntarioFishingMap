@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle water ripple under pin tip -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80E0F7FA"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M36,80 C42,84.5 66,84.5 72,80" />
+
+    <!-- Bold white map pin silhouette (centered in 66dp adaptive safe zone) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,23 C40.75,23 30,33.75 30,47 C30,63.2 50.2,78.4 52.8,80.3 C53.5,80.8 54.5,80.8 55.2,80.3 C57.8,78.4 78,63.2 78,47 C78,33.75 67.25,23 54,23 Z" />
+
+    <!-- Inner lake circle inside the map pin -->
+    <path
+        android:fillColor="#0E5A68"
+        android:pathData="M54,29 A18,18 0 1,1 53.99,29 Z" />
+
+    <!-- Subtle water highlight inside the circle -->
+    <path
+        android:fillColor="#1A7A8C"
+        android:pathData="M37,49 C43,46 49,51 56,48 C62,45.5 67,48 71,47 A18,18 0 0,1 37,49 Z" />
+
+    <!-- Crisp stylized sport fish swimming inside the map pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.5,41.5 L45.5,47 L39.5,52.5 L41.8,47 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43.8,47 C47.5,39.8 59.2,39.2 68.5,47 C59.2,54.8 47.5,54.2 43.8,47 Z" />
+
+    <!-- Dorsal fin accent in warm sunset amber -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M50.5,41.8 C53.5,38.2 57.5,38.4 60.5,41.2 C57.0,41.0 53.5,41.2 50.5,41.8 Z" />
+
+    <!-- Fish eye -->
+    <path
+        android:fillColor="#0B3D2E"
+        android:pathData="M62.5,44.6 A1.6,1.6 0 1,1 62.49,44.6 Z" />
+
+    <!-- Ontario's official White Trillium badge at top-right of pin -->
+    <path
+        android:fillColor="#0B4F3A"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:pathData="M71.5,20.2 A8.8,8.8 0 1,1 71.49,20.2 Z" />
+
+    <!-- Three subtle green sepals peeking between the white trillium petals -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M71.5,29.0 L75.9,26.5 L71.5,27.8 Z M71.5,29.0 L71.5,34.1 L72.6,29.6 Z M71.5,29.0 L67.1,26.5 L70.4,29.6 Z" />
+
+    <!-- Three iconic White Trillium petals (top, bottom-right, bottom-left) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.5,28.6 C69.1,26.4 69.2,23.8 71.5,21.7 C73.8,23.8 73.9,26.4 71.5,28.6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.8,29.2 C74.9,28.2 77.1,29.5 77.8,32.6 C74.8,33.6 72.5,32.3 71.8,29.2 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.2,29.2 C70.5,32.3 68.2,33.6 65.2,32.6 C65.9,29.5 68.1,28.2 71.2,29.2 Z" />
+
+    <!-- Golden trillium center -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M71.5,27.8 A1.2,1.2 0 1,1 71.49,27.8 Z" />
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome map pin with fish cutout for Android 13+ themed icons -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M54,23 C40.75,23 30,33.75 30,47 C30,63.2 50.2,78.4 52.8,80.3 C53.5,80.8 54.5,80.8 55.2,80.3 C57.8,78.4 78,63.2 78,47 C78,33.75 67.25,23 54,23 Z M43.8,47 C47.5,39.8 59.2,39.2 68.5,47 C59.2,54.8 47.5,54.2 43.8,47 Z M39.5,41.5 L45.5,47 L39.5,52.5 L41.8,47 Z" />
+</vector>
